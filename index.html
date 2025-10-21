@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=no"
+    />
+    <title>Web Poker Realistis</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="game-container">
+      <header>
+        <h1>Web Poker Realistis</h1>
+      </header>
+
+      <main class="poker-table">
+        <div class="opponents-container">
+          <!-- Area Lawan 1 (AI) -->
+          <div class="player-area opponent-area">
+            <div class="player-info">
+              <span class="player-status" id="opponent-status"></span>
+              <span class="player-name">Lawan 1 (AI)</span>
+              <span class="player-chips"
+                >Chip: <span id="opponent-chips">1000</span></span
+              >
+            </div>
+            <div class="player-cards" id="opponent-cards"></div>
+            <div class="hand-result" id="opponent-result"></div>
+          </div>
+
+          <!-- Area Lawan 2 (AI) -->
+          <div class="player-area opponent-area">
+            <div class="player-info">
+              <span class="player-status" id="opponent2-status"></span>
+              <span class="player-name">Lawan 2 (AI)</span>
+              <span class="player-chips"
+                >Chip: <span id="opponent2-chips">1000</span></span
+              >
+            </div>
+            <div class="player-cards" id="opponent2-cards"></div>
+            <div class="hand-result" id="opponent2-result"></div>
+          </div>
+        </div>
+
+        <!-- Area Komunitas & Pot -->
+        <div class="table-center">
+          <div class="pot-info">Pot: <span id="pot-amount">0</span></div>
+          <div class="community-cards" id="community-cards"></div>
+          <div class="status-message" id="status-message">
+            Klik "Mulai Permainan" untuk memulai
+          </div>
+        </div>
+
+        <!-- Area Pemain -->
+        <div class="player-area player-area-bottom">
+          <div class="player-cards" id="player-cards"></div>
+          <div class="hand-result" id="player-result"></div>
+          <div class="player-info">
+            <span class="player-status" id="player-status"></span>
+            <span class="player-name">Anda</span>
+            <span class="player-chips"
+              >Chip: <span id="player-chips">1000</span></span
+            >
+          </div>
+        </div>
+      </main>
+
+      <footer class="controls">
+        <button id="start-game-btn" class="btn btn-primary">
+          Mulai Permainan
+        </button>
+        <div class="action-buttons">
+          <button id="check-btn" class="btn btn-action" disabled>Check</button>
+          <button id="bet-btn" class="btn btn-action" disabled>Bet 50</button>
+          <button id="allin-btn" class="btn btn-danger" disabled>All-In</button>
+          <button id="fold-btn" class="btn btn-action" disabled>Fold</button>
+        </div>
+        <div class="emote-buttons">
+          <button class="emote-btn" data-emote="😊">😊</button>
+          <button class="emote-btn" data-emote="🤔">🤔</button>
+          <button class="emote-btn" data-emote="😭">😭</button>
+          <button class="emote-btn" data-emote="😎">😎</button>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
